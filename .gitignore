@@ -1,0 +1,6 @@
+.DS_Store
+node_modules/
+*.log
+data/sessions/*.json
+!data/sessions/index.json
+!data/sessions/example.json

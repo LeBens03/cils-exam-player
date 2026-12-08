@@ -1,0 +1,14 @@
+[
+  {
+    "id": "example",
+    "label": "CILS C1 · Example Session",
+    "complete": {
+      "ascolto": false,
+      "lettura": true,
+      "strutture": true,
+      "scritta": true,
+      "orale": true
+    },
+    "notes": "Demo session with synthetic data. Add real session files to this folder."
+  }
+]

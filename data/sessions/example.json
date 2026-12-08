@@ -1,0 +1,259 @@
+{
+  "id": "example",
+  "label": "CILS C1 · Example Session",
+  "level": "C1",
+  "sections": {
+    "ascolto": {
+      "timeLimitMin": 40,
+      "audioPlays": 2,
+      "note": "Audio non disponibile per questa sessione di esempio.",
+      "prove": [
+        {
+          "id": "ascolto-1",
+          "title": "Ascolto – Prova n. 1",
+          "type": "mcq",
+          "maxPoints": 7,
+          "instructions": "Ascolta il testo. Poi completa le frasi. Scegli una delle quattro proposte di completamento.",
+          "audio": { "url": "" },
+          "scoring": { "correct": 1, "wrong": 0 },
+          "items": [
+            {
+              "n": 1,
+              "stem": "Il testo parla di",
+              "options": {
+                "A": "un progetto culturale regionale.",
+                "B": "una campagna pubblicitaria nazionale.",
+                "C": "un evento sportivo internazionale.",
+                "D": "una ricerca scientifica universitaria."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 2,
+              "stem": "L'iniziativa è rivolta principalmente",
+              "options": {
+                "A": "agli studenti universitari.",
+                "B": "ai turisti stranieri.",
+                "C": "ai cittadini locali.",
+                "D": "agli insegnanti delle scuole."
+              },
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "id": "ascolto-2",
+          "title": "Ascolto – Prova n. 2",
+          "type": "select",
+          "maxPoints": 6,
+          "instructions": "Ascolta il testo. Poi leggi le affermazioni. Scegli le sei affermazioni che corrispondono a quello che hai sentito nel testo.",
+          "audio": { "url": "" },
+          "scoring": { "correct": 1, "wrong": -0.5 },
+          "answer": [2, 4, 6, 9, 11, 14],
+          "items": [
+            { "n": 1,  "text": "Il progetto è stato avviato tre anni fa." },
+            { "n": 2,  "text": "La collaborazione con le università è stata fondamentale." },
+            { "n": 3,  "text": "I finanziamenti provengono esclusivamente da fondi europei." },
+            { "n": 4,  "text": "Sono stati coinvolti esperti di diverse discipline." },
+            { "n": 5,  "text": "Il progetto si concluderà entro la fine dell'anno." },
+            { "n": 6,  "text": "I risultati saranno pubblicati in forma digitale." },
+            { "n": 7,  "text": "Le attività si svolgono solo nelle grandi città." },
+            { "n": 8,  "text": "Il responsabile è un professore ordinario." },
+            { "n": 9,  "text": "È prevista una fase di sperimentazione nelle scuole." },
+            { "n": 10, "text": "Il progetto ha già ricevuto premi internazionali." },
+            { "n": 11, "text": "La partecipazione della comunità è stata molto alta." },
+            { "n": 12, "text": "Tutti i materiali sono accessibili solo previo abbonamento." },
+            { "n": 13, "text": "La durata totale del progetto è di cinque anni." },
+            { "n": 14, "text": "Sono stati organizzati eventi aperti al pubblico." },
+            { "n": 15, "text": "Il progetto sarà replicato in altri paesi europei." }
+          ]
+        }
+      ]
+    },
+    "lettura": {
+      "timeLimitMin": 70,
+      "prove": [
+        {
+          "id": "lettura-1",
+          "title": "Comprensione della lettura – Prova n. 1",
+          "type": "mcq",
+          "maxPoints": 7,
+          "instructions": "Leggi il testo. Completa le frasi. Scegli una delle quattro proposte di completamento.",
+          "scoring": { "correct": 1, "wrong": 0 },
+          "passage": {
+            "title": "Il turismo sostenibile",
+            "paragraphs": [
+              "Il turismo sostenibile è diventato uno dei temi centrali del dibattito internazionale sulla gestione del territorio. Sempre più viaggiatori scelgono destinazioni che garantiscano un impatto ambientale ridotto e il rispetto delle comunità locali.",
+              "Le strutture ricettive certificate per la sostenibilità registrano una crescita costante delle prenotazioni, a dimostrazione che il pubblico è sempre più sensibile a queste tematiche. Gli operatori del settore hanno risposto investendo in tecnologie verdi e pratiche di economia circolare.",
+              "Tuttavia, il turismo sostenibile presenta ancora sfide significative. La certificazione dei servizi è spesso costosa e complessa, soprattutto per le piccole imprese. Inoltre, non esiste ancora uno standard unico riconosciuto a livello internazionale.",
+              "Le istituzioni pubbliche hanno un ruolo fondamentale da svolgere: definire normative chiare, supportare le imprese nella transizione verso modelli più sostenibili e sensibilizzare i turisti sull'importanza delle loro scelte."
+            ]
+          },
+          "items": [
+            {
+              "n": 1,
+              "stem": "Secondo il testo, il turismo sostenibile",
+              "options": {
+                "A": "è in calo a causa della pandemia.",
+                "B": "è al centro del dibattito sulla gestione del territorio.",
+                "C": "riguarda solo le destinazioni montane.",
+                "D": "è praticato esclusivamente dai giovani."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 2,
+              "stem": "Le strutture ricettive sostenibili registrano",
+              "options": {
+                "A": "una diminuzione delle prenotazioni.",
+                "B": "problemi di finanziamento.",
+                "C": "una crescita costante delle prenotazioni.",
+                "D": "difficoltà nel trovare personale qualificato."
+              },
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "id": "lettura-2",
+          "title": "Comprensione della lettura – Prova n. 2",
+          "type": "select",
+          "maxPoints": 7,
+          "instructions": "Leggi il testo. Poi leggi le affermazioni. Scegli le sette affermazioni che corrispondono al contenuto del testo.",
+          "scoring": { "correct": 1, "wrong": -0.5 },
+          "answer": [1, 3, 5, 7, 9, 12, 14],
+          "passage": {
+            "title": "L'intelligenza artificiale nel mondo del lavoro",
+            "paragraphs": [
+              "L'intelligenza artificiale sta trasformando profondamente il mercato del lavoro. Alcune professioni sono destinate a scomparire, mentre nuove figure professionali emergono in risposta alle nuove esigenze tecnologiche.",
+              "Gli esperti del settore sottolineano che la chiave per affrontare questa transizione è la formazione continua. I lavoratori che investono nell'aggiornamento delle proprie competenze digitali avranno maggiori opportunità nel mercato del lavoro del futuro.",
+              "Le aziende, dal canto loro, sono chiamate a ripensare i propri modelli organizzativi. La collaborazione tra esseri umani e macchine richiede nuove forme di leadership e una cultura aziendale orientata all'innovazione.",
+              "Le istituzioni pubbliche devono garantire che questa transizione avvenga in modo equo, evitando che le disuguaglianze esistenti si amplino ulteriormente. Politiche attive del lavoro e investimenti nell'istruzione sono strumenti indispensabili."
+            ]
+          },
+          "items": [
+            { "n": 1,  "text": "L'IA sta cambiando significativamente il mercato del lavoro." },
+            { "n": 2,  "text": "Tutte le professioni attuali sopravviveranno all'avvento dell'IA." },
+            { "n": 3,  "text": "La formazione continua è considerata essenziale per affrontare i cambiamenti." },
+            { "n": 4,  "text": "Le competenze digitali sono irrilevanti per il futuro del lavoro." },
+            { "n": 5,  "text": "Chi aggiorna le proprie competenze digitali avrà più opportunità lavorative." },
+            { "n": 6,  "text": "Le aziende non devono modificare i propri modelli organizzativi." },
+            { "n": 7,  "text": "La collaborazione tra umani e macchine richiede nuove forme di leadership." },
+            { "n": 8,  "text": "Il settore privato non ha responsabilità nella gestione della transizione." },
+            { "n": 9,  "text": "Le istituzioni pubbliche devono garantire una transizione equa." },
+            { "n": 10, "text": "Le disuguaglianze scompariranno automaticamente con l'adozione dell'IA." },
+            { "n": 11, "text": "Le politiche attive del lavoro non sono utili in questo contesto." },
+            { "n": 12, "text": "Gli investimenti nell'istruzione sono strumenti importanti per la transizione." },
+            { "n": 13, "text": "Le macchine sostituiranno completamente gli esseri umani in tutti i settori." },
+            { "n": 14, "text": "Una cultura aziendale orientata all'innovazione è necessaria per il cambiamento." },
+            { "n": 15, "text": "Il testo afferma che l'IA non ha impatto sull'organizzazione del lavoro." }
+          ]
+        }
+      ]
+    },
+    "strutture": {
+      "timeLimitMin": 50,
+      "prove": [
+        {
+          "id": "strutture-1",
+          "title": "Strutture della comunicazione – Prova n. 1",
+          "type": "cloze",
+          "maxPoints": 10,
+          "instructions": "Leggi il testo. Inserisci la parola mancante negli spazi. Scegli tra le parole proposte.",
+          "text": "La città di Firenze {{1}} una delle mete turistiche {{2}} visitate al mondo. Ogni anno {{3}} milioni di turisti arrivano {{4}} ammirare i suoi capolavori artistici. Il centro storico, {{5}} nel 1982 patrimonio dell'umanità dall'UNESCO, conserva opere {{6}} rinascimentali di inestimabile valore.",
+          "items": [
+            { "n": 1, "accept": ["è", "è una"] },
+            { "n": 2, "accept": ["più"] },
+            { "n": 3, "accept": ["milioni di"] },
+            { "n": 4, "accept": ["per"] },
+            { "n": 5, "accept": ["dichiarato", "riconosciuto"] },
+            { "n": 6, "accept": ["d'arte", "artistiche"] }
+          ]
+        },
+        {
+          "id": "strutture-2",
+          "title": "Strutture della comunicazione – Prova n. 2",
+          "type": "cloze",
+          "maxPoints": 20,
+          "instructions": "Leggi il testo. Scrivi la forma corretta del verbo tra parentesi.",
+          "text": "Marco (decidere) {{1}} di cambiare lavoro dopo dieci anni nella stessa azienda. (volere) {{2}} qualcosa di più stimolante. Quando (parlare) {{3}} con la sua famiglia, tutti (sostenere) {{4}} la sua scelta. Prima di (lasciare) {{5}} l'impiego attuale, Marco (prepararsi) {{6}} a lungo per i colloqui.",
+          "items": [
+            { "n": 1, "accept": ["ha deciso", "decise"] },
+            { "n": 2, "accept": ["voleva", "vuole"] },
+            { "n": 3, "accept": ["ha parlato", "parlò"] },
+            { "n": 4, "accept": ["hanno sostenuto", "sostennero"] },
+            { "n": 5, "accept": ["lasciare"] },
+            { "n": 6, "accept": ["si è preparato", "si preparò", "si era preparato"] }
+          ]
+        }
+      ]
+    },
+    "scritta": {
+      "timeLimitMin": 60,
+      "prove": [
+        {
+          "id": "scritta-1",
+          "title": "Produzione scritta – Prova n. 1",
+          "type": "writing",
+          "maxPoints": 15,
+          "minWords": 180,
+          "maxWords": 220,
+          "prompts": [
+            {
+              "id": "scritta-1a",
+              "title": "Testo 1",
+              "text": "Scrivi un articolo per una rivista italiana in cui discuti i vantaggi e gli svantaggi del lavoro da remoto. Fai riferimento alla tua esperienza personale o a esempi concreti."
+            },
+            {
+              "id": "scritta-1b",
+              "title": "Testo 2",
+              "text": "Scrivi una lettera formale al sindaco della tua città in cui proponi misure concrete per migliorare la mobilità urbana e ridurre l'inquinamento."
+            }
+          ]
+        }
+      ]
+    },
+    "orale": {
+      "timeLimitMin": 15,
+      "prove": [
+        {
+          "id": "orale-1",
+          "title": "Produzione orale – Prova n. 1",
+          "type": "oral",
+          "maxPoints": 15,
+          "tasks": [
+            {
+              "id": "orale-1a",
+              "title": "Monologo",
+              "instructions": "Scegli uno dei due argomenti. Parla per 4–5 minuti.",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "Il ruolo dello sport nella formazione dei giovani."
+                },
+                {
+                  "id": "B",
+                  "text": "L'importanza della lettura nell'era digitale."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "orale-2",
+          "title": "Produzione orale – Prova n. 2",
+          "type": "oral",
+          "maxPoints": 15,
+          "tasks": [
+            {
+              "id": "orale-2a",
+              "title": "Conversazione guidata",
+              "instructions": "Leggi il documento. Poi discuti con l'esaminatore esprimendo la tua opinione e portando argomentazioni a supporto.",
+              "document": "Secondo un recente rapporto, oltre il 60% dei giovani italiani tra i 18 e i 25 anni preferisce risiedere in una grande città piuttosto che in un piccolo centro, nonostante i costi più elevati. I principali motivi indicati sono le maggiori opportunità lavorative, l'offerta culturale e la vita sociale. Tuttavia, la pandemia ha fatto emergere nuovi modelli di vita, con molti giovani che rivalutano i vantaggi dei borghi e delle aree rurali."
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
